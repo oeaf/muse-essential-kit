@@ -65,7 +65,9 @@ description: 新 Muse 必装精选套件安装器。Use when asked to 安装必�
 - 验收：三个 SKILL.md 齐全。
 
 ### 10. answer-me-with-html（答案做成一页可视化 HTML）
-- 说明：自研 skill（am CLI 排版，模型只写 Markdown 草稿）。若用户给了本地包则装本地包；没有则跳过并在汇报里注明缺包。
+- 地址：https://github.com/oeaf/answer-me-with-html
+- 装法：clone 进 ~/workspace/custom-skills/local-answer-me-with-html
+- 验收：node ~/workspace/custom-skills/local-answer-me-with-html/scripts/am.mjs --help 能输出用法。
 
 ## 四、协作与工程类
 
