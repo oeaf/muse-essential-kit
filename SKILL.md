@@ -1,6 +1,6 @@
 ---
 name: muse-essential-kit
-description: 新 Muse 必装精选套件安装器。Use when asked to 安装必装套件、装精选 skill、essential kit、新 Muse 初始化。逐项安装下列 13 项并逐项冒烟验收，最后汇报每项装没装上。
+description: 新 Muse 必装精选套件安装器。Use when asked to 安装必装套件、装精选 skill、essential kit、新 Muse 初始化。逐项安装下列 14 项并逐项冒烟验收，最后汇报每项装没装上。
 ---
 
 # Muse 必装精选套件（安装器）
@@ -86,6 +86,12 @@ description: 新 Muse 必装精选套件安装器。Use when asked to 安装必�
 - 地址：https://github.com/oeaf/awesome-skills
 - 用法：用户发项目链接先查总表有没有、重复当场拦下；默认只收录索引不本地装，用户明确要求才装。
 - 专用仓同理按需查：oeaf/uncensored-local-models（无审查模型）、oeaf/model-magnet-links、oeaf/muse-device-control、oeaf/yangmao-playbook、oeaf/verification-unblock-playbook、oeaf/video-making-guides、oeaf/self-media-official-skills、oeaf/foreign-phone-number-playbook。
+
+### 14. douyin-share-download（抖音分享链接下无水印原片）
+- 地址：https://github.com/oeaf/douyin-share-download
+- 装法：clone 进 ~/workspace/custom-skills/local-douyin-share-download（依赖 curl_cffi，第 4 项已装）
+- 要点：分享页 SSR + 匿名访客凭证 ttwid 两次请求取 play_addr，拼 play 直链；移动端 UA；直链有时效现取现下；交付前去元数据。
+- 验收：python3 ~/workspace/custom-skills/local-douyin-share-download/scripts/douyin_dl.py --help 能输出用法。
 
 ## 汇报格式
 
